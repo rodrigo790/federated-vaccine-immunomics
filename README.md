@@ -19,6 +19,7 @@ python -m pip install -r requirements.txt
 python -m unittest discover -v
 python verify.py
 python analysis.py
+python sensitivity.py
 ```
 
 The checksum command verifies the committed release. Reruns can change benchmark timings, compressed file timestamps and rendered graphics.
@@ -32,3 +33,6 @@ The checksum command verifies the committed release. Reruns can change benchmark
 - [Original data or method](https://doi.org/10.6084/m9.figshare.17096978)
 
 The MIT license covers repository code. Original datasets, model weights and structural coordinates retain the terms of their providers. Only aggregate results are redistributed here.
+
+
+A second experiment reserves the largest site as an external client. It crosses equal or participant weighting with 1, 3 and 6 local steps. The [client sensitivity table](results/client_sensitivity.csv) includes site denominators and total simulated bytes.

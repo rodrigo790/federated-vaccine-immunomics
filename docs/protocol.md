@@ -19,3 +19,6 @@ Weight traffic counts float64 downlink and uplink. Setup counts three 64-bit fea
 ## Source
 
 [Study or method](https://doi.org/10.6084/m9.figshare.17096978)
+
+
+A second experiment reserves the largest site as an external client. It crosses equal or participant weighting with 1, 3 and 6 local steps. The [client sensitivity table](../results/client_sensitivity.csv) includes site denominators and total simulated bytes.
